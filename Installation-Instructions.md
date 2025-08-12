@@ -39,8 +39,8 @@
 
 ## Use pip to install
   - Open `miniconda3 prompt`
-  - Activate the environment: `conda activate Foraging`
-  - change to the directory: `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-foraging-task` 
+  - Activate the environment: `conda activate dynamic_memory`
+  - change to the directory: `C:\Users\svc_aind_behavior\Documents\GitHub\dynamic-memory-task` 
   - run `pip install -e .`
   - This should install all the required python packages. 
   - If you encounter errors in dependency or finding repositories, see [here](https://github.com/AllenNeuralDynamics/dynamic-foraging-task/wiki/Installation-Instructions#conda-installation-of-the-repository-fails-eg-errors-about-incompatible-packages) 
